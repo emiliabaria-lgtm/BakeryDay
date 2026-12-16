@@ -1,0 +1,128 @@
+body {
+    background-color: #fffa93;
+    color: #3c3c3c;
+    font-size: 10pt;
+    line-height: 14pt;
+    font-family: "Arial", sans-serif;
+}
+
+h1 {
+    font-size: 30pt;
+    font-weight: bold;
+    font-family: "Baskerville", sans-serif;
+}
+
+
+h2 {
+    font-size: 18pt;
+    font-weight: bold;
+}
+
+nav a {
+    color: #3c3c3c;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+#ui-elements a {
+    color: #3c3c3c;
+    text-decoration: none;
+    margin-left: 8px;
+}
+
+button {
+    font-size: 10pt;
+}
+
+footer {
+    font-size: 9pt;
+}
+
+/* === Backgrounds === */
+
+#container {
+    background-color: #ffffff;
+}
+
+#splash {
+    background-image: url("sky.jpg");
+    background-size: cover;
+    background-position: right center;
+}
+
+#display {
+    background-image: url("display.jpg");
+    background-size: cover;
+}
+
+#bagged {
+    background-image: url("bagged.jpg");
+    background-size: cover;
+}
+
+#scones {
+    background-image: url(scones.jpg);
+    background-size: cover;
+
+}
+
+/* === Box Model === */
+
+#container {
+    width: 1000px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+#splash {
+    height: 500px;
+}
+
+#about {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#display,
+#bagged {
+    height: 300px;
+}
+
+/* === Layout === */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+#breads {
+    display: flex;
+
+}
+
+#display,
+#bagged,#scones {
+    flex: 1;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    background-color: #0de73c;
+    color: #000000;
+    border: none;
+    padding: 1
+}
+
+#splash {
+    padding-left: 80px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
